@@ -11,9 +11,12 @@ This is the most well-known method in Word Embedding and widely used. It is  bas
 You can find very good resources to know about the method here: 
 * [Beginner Introduction to Word Embedding](https://skymind.ai/wiki/word2vec)
 * [Tensor Flow Description of Word2Vec](https://www.tensorflow.org/tutorials/representation/word2vec)
-* [Mikolov article on Skip-Gram] (https://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf)
-* [Mikolov article on CBOW] (https://arxiv.org/pdf/1301.3781.pdf
+* [Mikolov article on Skip-Gram](https://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf)
+* [Mikolov article on CBOW](https://arxiv.org/pdf/1301.3781.pdf)
+
 #### Glove 
+Glove method, does not use the neural network architecture. Instead it defines an objective function that must be minimized and use normal optimization methods to minimize the objective function. This is also one of the most widely used methods: 
+* [Glove main article](https://nlp.stanford.edu/pubs/glove.pd)
 
 
 #### FastText 
