@@ -18,7 +18,6 @@ You can find very good resources to know about the method here:
 Glove method, does not use the neural network architecture. Instead it defines an objective function that must be minimized and use normal optimization methods to minimize the objective function. This is also one of the most widely used methods: 
 * [Glove main article](https://nlp.stanford.edu/pubs/glove.pd)
 
-
 #### FastText 
 
 #### Elmo 
